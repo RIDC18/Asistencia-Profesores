@@ -1,0 +1,14 @@
+﻿[
+  {"nombre": "Ana", "apellido": "Rojas", "ci": "1234567", "presente": false},
+  {"nombre": "Carlos", "apellido": "Mendez", "ci": "2345678", "presente": true},
+  {"nombre": "Lucia", "apellido": "Gomez", "ci": "3456789", "presente": false},
+  {"nombre": "Martin", "apellido": "Diaz", "ci": "4567890", "presente": false},
+  {"nombre": "Elena", "apellido": "Suarez", "ci": "5678901", "presente": true},
+  {"nombre": "Jorge", "apellido": "Vera", "ci": "6789012", "presente": false},
+  {"nombre": "Paula", "apellido": "Ortega", "ci": "7890123", "presente": false},
+  {"nombre": "Ramon", "apellido": "Silva", "ci": "8901234", "presente": false},
+  {"nombre": "Sofia", "apellido": "Paz", "ci": "9012345", "presente": true},
+  {"nombre": "Diego", "apellido": "Castro", "ci": "1122334", "presente": false},
+  {"nombre": "Valeria", "apellido": "Reyes", "ci": "2233445", "presente": false},
+  {"nombre": "Nicolas", "apellido": "Torres", "ci": "3344556", "presente": true}
+]

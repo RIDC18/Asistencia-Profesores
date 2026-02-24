@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Importar profesores</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="app-kicker">Carga de datos</p>
+          <h1>Importar profesores</h1>
+          <p class="app-subtitle">
+            Pega desde Excel o sube un CSV. Columnas: nombre, apellido, CI, presente (opcional).
+          </p>
+        </div>
+        <a class="app-link" href="/">Volver</a>
+      </header>
+
+      <section class="search-card">
+        <label class="search-label" for="import-text">Lista de profesores</label>
+        <textarea
+          id="import-text"
+          class="import-textarea"
+          rows="10"
+          placeholder="Ana&#9;Rojas&#9;1234567&#9;1"
+        ></textarea>
+        <div class="import-row">
+          <input id="file-input" class="file-input" type="file" accept=".csv,.txt,.tsv" />
+          <button id="import-btn" type="button">Importar</button>
+          <a id="export-btn" class="app-link" href="/api/profesores/export">Exportar CSV</a>
+          <button id="clear-btn" type="button">Vaciar datos</button>
+        </div>
+        <p class="search-hint">
+          Presente acepta 1/0, si/no, true/false. Si no se indica, queda en ausente.
+        </p>
+      </section>
+
+      <div id="status" class="status" role="status" aria-live="polite">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="status-text"></span>
+      </div>
+
+      <section class="results-card">
+        <div class="admin-row">
+          <p class="import-help">
+            Ejemplo rapido: copia columnas desde Excel (nombre, apellido, CI, presente) y pega aqui.
+          </p>
+          <button id="refresh-btn" type="button">Actualizar lista</button>
+        </div>
+        <div id="admin-count" class="search-hint"></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Nombre</th>
+                <th>Apellido</th>
+                <th>CI</th>
+                <th>Presente</th>
+                <th>Actualizado</th>
+              </tr>
+            </thead>
+            <tbody id="admin-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

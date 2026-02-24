@@ -1,0 +1,94 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Asistencia Profesores</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="home">
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="app-kicker">Validacion presencial</p>
+          <h1>Asistencia de profesores</h1>
+          <p class="app-subtitle">
+            Busca por nombre, apellido o CI. Marca asistencia sin salir de esta pantalla.
+          </p>
+        </div>
+        <div class="app-actions">
+          <div class="app-badge">Multiusuario</div>
+          <a class="app-link" href="admin.html">Cargar lista</a>
+        </div>
+      </header>
+
+      <div class="app-grid">
+        <section class="search-card search-panel">
+          <label class="search-label" for="search">Busqueda rapida</label>
+          <div class="search-row">
+            <input
+              id="search"
+              type="text"
+              placeholder="Ej: Ana Rojas o 1234567"
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <button id="search-btn" type="button">Buscar</button>
+          </div>
+          <p class="search-hint">Si escribes numeros se prioriza CI exacto.</p>
+        </section>
+
+        <div id="status" class="status status-panel" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="status-text"></span>
+        </div>
+
+        <section class="results-card results-panel">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Nombre</th>
+                  <th>Apellido</th>
+                  <th>CI</th>
+                  <th>Presente</th>
+                </tr>
+              </thead>
+              <tbody id="results-body"></tbody>
+            </table>
+          </div>
+          <div id="empty" class="empty">Escribe para buscar profesores.</div>
+        </section>
+
+        <section class="search-card keypad-panel">
+          <label class="search-label">Teclado numerico</label>
+          <div class="keypad" id="keypad" aria-label="Teclado numerico">
+            <button class="keypad-btn" type="button" data-key="1">1</button>
+            <button class="keypad-btn" type="button" data-key="2">2</button>
+            <button class="keypad-btn" type="button" data-key="3">3</button>
+            <button class="keypad-btn" type="button" data-key="4">4</button>
+            <button class="keypad-btn" type="button" data-key="5">5</button>
+            <button class="keypad-btn" type="button" data-key="6">6</button>
+            <button class="keypad-btn" type="button" data-key="7">7</button>
+            <button class="keypad-btn" type="button" data-key="8">8</button>
+            <button class="keypad-btn" type="button" data-key="9">9</button>
+            <button class="keypad-btn keypad-action" type="button" data-action="clear">Limpiar</button>
+            <button class="keypad-btn" type="button" data-key="0">0</button>
+            <button class="keypad-btn keypad-action" type="button" data-action="backspace">Borrar</button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
